@@ -37,7 +37,7 @@ export default function AquaCityPhase5() {
             fontFamily: 'system-ui, sans-serif', fontWeight: 400,
             letterSpacing: '0.3em', textTransform: 'uppercase',
             borderLeft: '2px solid #c9a84c', paddingLeft: '0.75rem',
-          }}>Faza 5 · 2031</span>
+          }}>Phase 5 · 2031</span>
         </div>
 
         <div ref={cardRef} className="slide-card slide-card--center" style={{ position: 'absolute', bottom: '12%', left: '50%', transform: 'translateX(-50%)', maxWidth: '600px', textAlign: 'center', opacity: 0 }}>
@@ -46,16 +46,16 @@ export default function AquaCityPhase5() {
               color: '#c9a84c', fontSize: 'clamp(0.65rem, 1vw, 0.8rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 400,
               letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: '1.2rem',
-            }}>Smještaj na jezeru</p>
+            }}>Lakeside Accommodation</p>
             <h2 style={{
               color: '#ffffff', fontSize: 'clamp(2rem, 3.8vw, 3.2rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 300,
               lineHeight: 1.2, letterSpacing: '-0.02em', margin: '0 0 1.5rem 0',
             }}>
-              Glamping i plutajući<br /><span style={{ fontWeight: 600 }}>bungalovi</span>
+              Glamping and floating<br /><span style={{ fontWeight: 600 }}>bungalows</span>
             </h2>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-              {['Plutajući bungalovi na jezeru', 'Glamping kamp s premium uslugom', 'Doživljaj noći nad vodom'].map((item) => (
+              {['Floating bungalows on the lake', 'Glamping camp with premium service', 'The experience of a night over the water'].map((item) => (
                 <li key={item} style={{
                   color: 'rgba(255,255,255,0.7)', fontSize: 'clamp(0.9rem, 1.4vw, 1.05rem)',
                   fontFamily: 'system-ui, sans-serif', fontWeight: 300, marginBottom: '0.65rem',

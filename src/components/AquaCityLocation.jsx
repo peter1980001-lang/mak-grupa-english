@@ -37,17 +37,17 @@ export default function AquaCityLocation() {
               color: '#c9a84c', fontSize: 'clamp(0.65rem, 1vw, 0.8rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 400,
               letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: '1.2rem',
-            }}>Strateška lokacija</p>
+            }}>Strategic Location</p>
             <h2 style={{
               color: '#ffffff', fontSize: 'clamp(2rem, 3.8vw, 3.2rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 300,
               lineHeight: 1.2, letterSpacing: '-0.02em', margin: '0 0 1.5rem 0',
             }}>
-              Rijetka prednost<br />
-              <span style={{ fontWeight: 600 }}>za Varaždin</span>
+              A rare advantage<br />
+              <span style={{ fontWeight: 600 }}>for Varaždin</span>
             </h2>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-              {['Prirodno jezero blizu urbanog središta', 'Zagreb · Slovenija · Austrija', 'Promet i vidljivost već postoje'].map((item) => (
+              {['Natural lake close to an urban centre', 'Zagreb · Slovenia · Austria', 'Traffic and visibility already exist'].map((item) => (
                 <li key={item} style={{
                   color: 'rgba(255,255,255,0.7)', fontSize: 'clamp(0.9rem, 1.4vw, 1.05rem)',
                   fontFamily: 'system-ui, sans-serif', fontWeight: 300, marginBottom: '0.65rem',

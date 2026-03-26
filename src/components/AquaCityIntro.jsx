@@ -33,21 +33,21 @@ export default function AquaCityIntro() {
               color: '#c9a84c', fontSize: 'clamp(0.7rem, 1.1vw, 0.85rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 400,
               letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: '1rem',
-            }}>AquaCity Varaždin</p>
+            }}>AquaCity Varaždin · Overview</p>
             <h2 style={{
               color: '#ffffff', fontSize: 'clamp(2.2rem, 4.8vw, 4rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 300,
               lineHeight: 1.15, letterSpacing: '-0.02em', margin: 0,
             }}>
-              Od postojećeg prostora<br />
-              do cjelogodišnje<br />
-              <span style={{ fontWeight: 600 }}>destinacije</span>
+              From an existing space<br />
+              to a year-round<br />
+              <span style={{ fontWeight: 600 }}>destination</span>
             </h2>
             <p style={{
               color: 'rgba(255,255,255,0.45)', fontSize: 'clamp(0.65rem, 0.95vw, 0.8rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 300,
               letterSpacing: '0.2em', textTransform: 'uppercase', marginTop: '1.5rem',
-            }}>Vizija razvoja M.A.K Grupe · 2026</p>
+            }}>M.A.K Group Development Vision · 2026</p>
           </GlassBox>
         </div>
       </CanvasSection>

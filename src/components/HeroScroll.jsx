@@ -83,7 +83,7 @@ export default function HeroScroll() {
             userSelect: 'none',
           }}
         >
-          Predstavlja
+          Presents
         </p>
 
         <img
@@ -119,7 +119,7 @@ export default function HeroScroll() {
             userSelect: 'none',
           }}
         >
-          Razvoj koncepta i strateških projekata
+          Concept Development & Strategic Projects
         </p>
       </div>
     </>

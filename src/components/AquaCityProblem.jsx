@@ -38,17 +38,17 @@ export default function AquaCityProblem() {
               color: '#c9a84c', fontSize: 'clamp(0.65rem, 1vw, 0.8rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 400,
               letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: '1.2rem',
-            }}>AquaCity danas</p>
+            }}>AquaCity Today</p>
             <h2 style={{
               color: '#ffffff', fontSize: 'clamp(2rem, 3.8vw, 3.2rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 300,
               lineHeight: 1.2, letterSpacing: '-0.02em', margin: '0 0 1.5rem 0',
             }}>
-              Jezero postoji.<br />
-              <span style={{ fontWeight: 600 }}>Potencijal ne.</span>
+              The lake exists.<br />
+              <span style={{ fontWeight: 600 }}>The potential doesn't.</span>
             </h2>
             <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 1.8rem 0' }}>
-              {['Sadržaj ograničen na obalu', 'Jezero nema aktivnu ulogu', 'Kratki boravci, ograničena potrošnja'].map((item) => (
+              {['Activities limited to the shoreline', 'The lake plays no active role', 'Short stays, limited spending'].map((item) => (
                 <li key={item} style={{
                   color: 'rgba(255,255,255,0.7)', fontSize: 'clamp(0.9rem, 1.4vw, 1.05rem)',
                   fontFamily: 'system-ui, sans-serif', fontWeight: 300, marginBottom: '0.65rem',
@@ -63,8 +63,8 @@ export default function AquaCityProblem() {
               fontFamily: 'system-ui, sans-serif', fontWeight: 300, letterSpacing: '0.05em',
               borderTop: '1px solid rgba(201,168,76,0.4)', paddingTop: '1rem', margin: 0,
             }}>
-              Lokacija je snaga —{' '}
-              <span style={{ color: '#c9a84c', fontWeight: 500 }}>iskorištenje je slabost</span>
+              The location is a strength —{' '}
+              <span style={{ color: '#c9a84c', fontWeight: 500 }}>its utilisation is the weakness</span>
             </p>
           </GlassBox>
         </div>

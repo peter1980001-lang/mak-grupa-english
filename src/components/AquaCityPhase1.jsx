@@ -41,7 +41,7 @@ export default function AquaCityPhase1() {
             fontFamily: 'system-ui, sans-serif', fontWeight: 400,
             letterSpacing: '0.3em', textTransform: 'uppercase',
             borderLeft: '2px solid #c9a84c', paddingLeft: '0.75rem',
-          }}>Faza 1 · 2027</span>
+          }}>Phase 1 · 2027</span>
         </div>
 
         <div ref={cardRef} className="slide-card" style={{ position: 'absolute', top: '50%', left: '8%', transform: 'translateY(-50%)', maxWidth: '520px', opacity: 0 }}>
@@ -50,16 +50,16 @@ export default function AquaCityPhase1() {
               color: '#c9a84c', fontSize: 'clamp(0.65rem, 1vw, 0.8rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 400,
               letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: '1.2rem',
-            }}>Aktivacija jezera</p>
+            }}>Lake Activation</p>
             <h2 style={{
               color: '#ffffff', fontSize: 'clamp(2rem, 3.8vw, 3.2rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 300,
               lineHeight: 1.2, letterSpacing: '-0.02em', margin: '0 0 1.5rem 0',
             }}>
-              Jezero postaje<br /><span style={{ fontWeight: 600 }}>prostor boravka</span>
+              The lake becomes<br /><span style={{ fontWeight: 600 }}>a place to stay</span>
             </h2>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-              {['Električni PLJUS brodići', 'Plutajuće platforme na vodi', 'Novo iskustvo za posjetitelje'].map((item) => (
+              {['Electric PLJUS boats', 'Floating platforms on the water', 'A new experience for visitors'].map((item) => (
                 <li key={item} style={{
                   color: 'rgba(255,255,255,0.7)', fontSize: 'clamp(0.9rem, 1.4vw, 1.05rem)',
                   fontFamily: 'system-ui, sans-serif', fontWeight: 300, marginBottom: '0.65rem',

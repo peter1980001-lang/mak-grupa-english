@@ -36,16 +36,16 @@ export default function AquaCityVision() {
               color: '#c9a84c', fontSize: 'clamp(0.65rem, 1vw, 0.8rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 400,
               letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: '1.2rem',
-            }}>Vizija</p>
+            }}>Vision</p>
             <h2 style={{
               color: '#ffffff', fontSize: 'clamp(2.2rem, 4.2vw, 3.6rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 300,
               lineHeight: 1.15, letterSpacing: '-0.02em', margin: '0 0 2rem 0',
             }}>
-              Iz mjesta dolaska<br />u <span style={{ fontWeight: 600 }}>destinaciju ostanka</span>
+              From a place to visit<br />to a <span style={{ fontWeight: 600 }}>destination to stay</span>
             </h2>
             <div style={{ display: 'flex', justifyContent: 'center', gap: '3rem' }}>
-              {[{ n: '01', label: 'Aktivno jezero' }, { n: '02', label: 'Cijeli dan' }, { n: '03', label: 'Cijelu godinu' }].map((p) => (
+              {[{ n: '01', label: 'Active Lake' }, { n: '02', label: 'All Day' }, { n: '03', label: 'All Year' }].map((p) => (
                 <div key={p.n} style={{ textAlign: 'center' }}>
                   <p style={{
                     color: '#c9a84c', fontSize: 'clamp(1.1rem, 2vw, 1.5rem)',

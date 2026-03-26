@@ -37,7 +37,7 @@ export default function AquaCityPhase2() {
             fontFamily: 'system-ui, sans-serif', fontWeight: 400,
             letterSpacing: '0.3em', textTransform: 'uppercase',
             borderLeft: '2px solid #c9a84c', paddingLeft: '0.75rem',
-          }}>Faza 2 · 2028</span>
+          }}>Phase 2 · 2028</span>
         </div>
 
         <div ref={cardRef} className="slide-card" style={{ position: 'absolute', bottom: '12%', left: '8%', maxWidth: '540px', opacity: 0 }}>
@@ -46,16 +46,16 @@ export default function AquaCityPhase2() {
               color: '#c9a84c', fontSize: 'clamp(0.65rem, 1vw, 0.8rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 400,
               letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: '1.2rem',
-            }}>Večernji sadržaji</p>
+            }}>Evening Entertainment</p>
             <h2 style={{
               color: '#ffffff', fontSize: 'clamp(2rem, 3.8vw, 3.2rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 300,
               lineHeight: 1.2, letterSpacing: '-0.02em', margin: '0 0 1.5rem 0',
             }}>
-              Kino na jezeru —<br /><span style={{ fontWeight: 600 }}>pod otvorenim nebom</span>
+              Cinema on the lake —<br /><span style={{ fontWeight: 600 }}>under the open sky</span>
             </h2>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-              {['Vanjski LED ekran na vodi', 'Filmovi, sport, kulturna događanja', 'AquaCity aktivan dan i noć'].map((item) => (
+              {['Outdoor LED screen on the water', 'Films, sports, cultural events', 'AquaCity active day and night'].map((item) => (
                 <li key={item} style={{
                   color: 'rgba(255,255,255,0.7)', fontSize: 'clamp(0.9rem, 1.4vw, 1.05rem)',
                   fontFamily: 'system-ui, sans-serif', fontWeight: 300, marginBottom: '0.65rem',

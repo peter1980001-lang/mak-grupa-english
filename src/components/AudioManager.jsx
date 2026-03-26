@@ -108,7 +108,7 @@ export default function AudioManager() {
   return (
     <button
       onClick={toggle}
-      title={!started ? 'Pokreni glazbu' : muted ? 'Uključi glazbu' : 'Isključi glazbu'}
+      title={!started ? 'Start music' : muted ? 'Unmute music' : 'Mute music'}
       style={{
         position:       'fixed',
         bottom:         '1.6rem',

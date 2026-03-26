@@ -83,16 +83,16 @@ export default function HomePage() {
         <GlassBox style={{ maxWidth: '700px', textAlign: 'center', padding: '3rem 3.5rem' }}>
           <p style={T.label}>AquaCity Varaždin</p>
           <h2 style={{ ...T.h2, fontSize: 'clamp(2.2rem, 4vw, 3.4rem)', marginBottom: '1.6rem' }}>
-            Mjesto koje generacije<br />
-            <span style={T.gold}>već poznaju</span>
+            A place generations<br />
+            <span style={T.gold}>already know</span>
           </h2>
           <p style={{ ...T.body, marginBottom: '2rem', fontSize: 'clamp(0.9rem, 1.4vw, 1.05rem)' }}>
-            Desetljećima je AquaCity jedno od glavnih mjesta ocupljanja u Varaždinu.
-            Generacije dolaze ovdje plivati, opuštati se i provoditi vrijeme s obitelji.
+            For decades, AquaCity has been one of the main gathering places in Varaždin.
+            Generations come here to swim, relax, and spend time with their families.
           </p>
           <div style={T.divider} />
           <p style={{ ...T.body, fontSize: 'clamp(1rem, 1.5vw, 1.1rem)', color: 'rgba(255,255,255,0.85)', fontStyle: 'italic' }}>
-            "AquaCity nije samo lokacija. To je dio Varaždina."
+            "AquaCity is not just a location. It is part of Varaždin."
           </p>
         </GlassBox>
       </StaticSlide>
@@ -115,37 +115,37 @@ export default function HomePage() {
       ══════════════════════════════════════════════════════════════════════ */}
       <StaticSlide id="static-varazdin-transit" zIndex={6} height="160vh">
         <GlassBox style={{ maxWidth: '760px', padding: '3rem 3.5rem' }}>
-          <p style={T.label}>Strateška pozicija</p>
+          <p style={T.label}>Strategic Position</p>
           <h2 style={{ ...T.h2, marginBottom: '2rem' }}>
-            Varaždin kao točka<br />
-            <span style={T.gold}>dolaska i prolaza</span>
+            Varaždin as a gateway<br />
+            <span style={T.gold}>and transit point</span>
           </h2>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem' }}>
             <div>
-              <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.8rem' }}>Prometna mreža</p>
+              <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.8rem' }}>Transport Network</p>
               <ul style={{ padding: 0, margin: 0 }}>
                 {[
-                  'Između Zagreba i sjevera Hrvatske',
-                  'Prema Sloveniji i Austriji',
-                  'Regionalne turističke rute',
+                  'Between Zagreb and northern Croatia',
+                  'Towards Slovenia and Austria',
+                  'Regional tourist routes',
                 ].map(t => <Bullet key={t}>{t}</Bullet>)}
               </ul>
             </div>
             <div>
-              <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.8rem' }}>Neiskorišteni potencijal</p>
+              <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.8rem' }}>Untapped Potential</p>
               <ul style={{ padding: 0, margin: 0 }}>
                 {[
-                  'Boravak u gradu ostaje kratak',
-                  'Potencijal dolazaka nije iskorišten',
-                  'Cilj: pretvoriti prolazak u razlog za ostanak',
+                  'Stays in the city remain short',
+                  'Visitor potential is not being utilised',
+                  'Goal: turn transit into a reason to stay',
                 ].map(t => <Bullet key={t}>{t}</Bullet>)}
               </ul>
             </div>
           </div>
           <div style={T.divider} />
           <p style={{ ...T.body, color: 'rgba(255,255,255,0.8)', textAlign: 'center', fontSize: 'clamp(0.95rem, 1.4vw, 1.05rem)' }}>
-            AquaCity ima sve elemente —<br />
-            <span style={T.gold}>nedostaje sadržaj koji produžuje boravak.</span>
+            AquaCity has all the elements —<br />
+            <span style={T.gold}>what's missing is the content that extends the stay.</span>
           </p>
         </GlassBox>
       </StaticSlide>
@@ -162,42 +162,42 @@ export default function HomePage() {
       ══════════════════════════════════════════════════════════════════════ */}
       <StaticSlide id="static-model" zIndex={8} height="180vh">
         <GlassBox style={{ maxWidth: '820px', padding: '3rem 3.5rem' }}>
-          <p style={T.label}>Model razvoja</p>
+          <p style={T.label}>Development Model</p>
           <h2 style={{ ...T.h2, marginBottom: '2.2rem' }}>
-            Kontroliran, siguran<br />
-            <span style={T.gold}>i bez rizika za Grad</span>
+            Controlled, safe<br />
+            <span style={T.gold}>and risk-free for the City</span>
           </h2>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '1.6rem', marginBottom: '1.8rem' }}>
             <div style={{ background: 'rgba(201,168,76,0.06)', borderRadius: '12px', padding: '1.4rem 1.2rem' }}>
-              <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.7rem' }}>Zaštita okoliša</p>
+              <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.7rem' }}>Environmental Protection</p>
               <ul style={{ padding: 0, margin: 0 }}>
                 {[
-                  'Uklonjivi, reverzibilni sustavi',
-                  'Električna rješenja bez buke',
-                  'Jasno definirane zone korištenja',
-                  'Usklađenost s ekološkim standardima',
+                  'Removable, reversible systems',
+                  'Electric, noise-free solutions',
+                  'Clearly defined usage zones',
+                  'Compliance with ecological standards',
                 ].map(t => <Bullet key={t}>{t}</Bullet>)}
               </ul>
             </div>
             <div style={{ background: 'rgba(201,168,76,0.06)', borderRadius: '12px', padding: '1.4rem 1.2rem' }}>
-              <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.7rem' }}>Grad bez ulaganja</p>
+              <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.7rem' }}>City Without Investment</p>
               <ul style={{ padding: 0, margin: 0 }}>
                 {[
-                  'Privatni kapital i investitori',
-                  'M.A.K Grupa razvija i upravlja',
-                  'Svi elementi su uklonjivi',
-                  'Grad zadržava regulatornu kontrolu',
+                  'Private capital and investors',
+                  'M.A.K Group develops and manages',
+                  'All elements are removable',
+                  'The City retains regulatory control',
                 ].map(t => <Bullet key={t}>{t}</Bullet>)}
               </ul>
             </div>
             <div style={{ background: 'rgba(201,168,76,0.06)', borderRadius: '12px', padding: '1.4rem 1.2rem' }}>
-              <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.7rem' }}>Fazni pristup</p>
+              <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.7rem' }}>Phased Approach</p>
               <ul style={{ padding: 0, margin: 0 }}>
                 {[
-                  'Svaka faza funkcionira samostalno',
-                  'Donosi vrijednost odmah',
-                  'Ne stvara dugoročne obveze',
-                  'Razvoj se temelji na rezultatima',
+                  'Each phase operates independently',
+                  'Delivers value immediately',
+                  'Creates no long-term obligations',
+                  'Development is driven by results',
                 ].map(t => <Bullet key={t}>{t}</Bullet>)}
               </ul>
             </div>
@@ -205,12 +205,12 @@ export default function HomePage() {
           <div style={T.divider} />
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.4rem' }}>
             <Card
-              title="Realizacijski okvir"
-              body="Faze su jasno strukturirane i vremenski definirane. Svaki korak ima ograničen opseg i mjerljiv rezultat. Projekt se temelji na stvarnim podacima, ne pretpostavkama."
+              title="Implementation Framework"
+              body="Phases are clearly structured and time-defined. Each step has a limited scope and measurable outcome. The project is based on real data, not assumptions."
             />
             <Card
-              title="Zašto ovaj model funkcionira"
-              body="Nema potrebe za velikim početnim ulaganjem. Rizik se smanjuje kroz fazni pristup. Svaka faza potvrđuje opravdanost sljedeće — razvoj se događa uz stalnu mogućnost prilagodbe."
+              title="Why This Model Works"
+              body="No large initial investment is required. Risk is reduced through the phased approach. Each phase validates the next — development happens with ongoing adaptability."
             />
           </div>
         </GlassBox>
@@ -222,17 +222,17 @@ export default function HomePage() {
       ══════════════════════════════════════════════════════════════════════ */}
       <StaticSlide id="static-phases" zIndex={9} height="170vh">
         <GlassBox style={{ maxWidth: '800px', padding: '3rem 3.5rem' }}>
-          <p style={{ ...T.label, textAlign: 'center', marginBottom: '1.6rem' }}>Plan razvoja</p>
+          <p style={{ ...T.label, textAlign: 'center', marginBottom: '1.6rem' }}>Development Plan</p>
           <h2 style={{ ...T.h2, textAlign: 'center', marginBottom: '2.4rem', fontSize: 'clamp(2rem, 3.5vw, 3rem)' }}>
-            Pet faza <span style={T.gold}>transformacije</span>
+            Five phases of <span style={T.gold}>transformation</span>
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
             {[
-              { faza: 'Faza 1', year: '2027', title: 'Aktivacija vode i društvenih sadržaja', desc: 'Električni PLJUS brodići, plutajuće platforme — jezero postaje aktivan prostor boravka' },
-              { faza: 'Faza 2', year: '2028', title: 'Večernji sadržaji i kino', desc: 'LED ekran na vodi, filmovi, sport i kulturna događanja — AquaCity aktivan dan i noć' },
-              { faza: 'Faza 3', year: '2029', title: 'Aktivne vodene atrakcije', desc: 'Napuhavajući vodeni park, 30+ atrakcija — nova razina atraktivnosti i ponovnih dolazaka' },
-              { faza: 'Faza 4', year: '2030', title: 'Wellness i Fitness', desc: 'Sauna, spa, outdoor fitness uz jezero — cjelogodišnja rutina, ne samo sezonski posjet' },
-              { faza: 'Faza 5', year: '2031', title: 'Smještaj na jezeru', desc: 'Glamping, plutajući bungalovi — posjet postaje boravak, viša vrijednost po gostu' },
+              { faza: 'Phase 1', year: '2027', title: 'Water & social activation', desc: 'Electric PLJUS boats, floating platforms — the lake becomes an active living space' },
+              { faza: 'Phase 2', year: '2028', title: 'Evening entertainment & cinema', desc: 'LED screen on the water, films, sports and cultural events — AquaCity active day and night' },
+              { faza: 'Phase 3', year: '2029', title: 'Active water attractions', desc: 'Inflatable water park, 30+ attractions — a new level of appeal and repeat visits' },
+              { faza: 'Phase 4', year: '2030', title: 'Wellness & Fitness', desc: 'Sauna, spa, outdoor fitness by the lake — year-round routine, not just a seasonal visit' },
+              { faza: 'Phase 5', year: '2031', title: 'Lakeside accommodation', desc: 'Glamping, floating bungalows — a visit becomes a stay, higher value per guest' },
             ].map(({ faza, year, title, desc }, i) => (
               <div key={faza} style={{
                 display: 'flex', alignItems: 'flex-start', gap: '1.5rem',
@@ -252,7 +252,7 @@ export default function HomePage() {
           </div>
           <div style={T.divider} />
           <p style={{ ...T.body, textAlign: 'center', color: 'rgba(255,255,255,0.5)', fontSize: 'clamp(0.78rem, 1.1vw, 0.9rem)' }}>
-            Razvoj ide od jednostavnih prema kompleksnijim sadržajima — smještaj dolazi tek kao završni korak, nakon što destinacija već funkcionira.
+            Development progresses from simpler to more complex offerings — accommodation comes only as the final step, once the destination is already working.
           </p>
         </GlassBox>
       </StaticSlide>
@@ -288,20 +288,20 @@ export default function HomePage() {
       ══════════════════════════════════════════════════════════════════════ */}
       <StaticSlide id="static-full-vision" zIndex={15} height="160vh">
         <GlassBox style={{ maxWidth: '720px', textAlign: 'center', padding: '3rem 3.5rem' }}>
-          <p style={T.label}>Cjelovita vizija</p>
+          <p style={T.label}>Complete Vision</p>
           <h2 style={{ ...T.h2, fontSize: 'clamp(2.2rem, 4vw, 3.4rem)', marginBottom: '1.8rem' }}>
-            AquaCity postaje<br />
-            <span style={T.gold}>mjesto ostanka</span>
+            AquaCity becomes<br />
+            <span style={T.gold}>a destination to stay</span>
           </h2>
           <p style={{ ...T.body, marginBottom: '2rem', fontSize: 'clamp(0.9rem, 1.4vw, 1.05rem)', color: 'rgba(255,255,255,0.8)' }}>
-            Kombinacijom svih pet faza, AquaCity postaje prostor kontinuiranog korištenja —
-            aktivan dan, večer i cijelu godinu.
+            Through the combination of all five phases, AquaCity becomes a space of continuous use —
+            active day, evening and all year round.
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.2rem', marginBottom: '1.8rem' }}>
             {[
-              { icon: '◈', title: 'Dolaze redovito', desc: 'Rutina, ne samo sezonski posjet' },
-              { icon: '◈', title: 'Ostaju dulje', desc: 'Sadržaj koji opravdava produljenje boravka' },
-              { icon: '◈', title: 'Vraćaju se', desc: 'Destinacija koja postaje navika' },
+              { icon: '◈', title: 'Regular Visits', desc: 'A routine, not just a seasonal visit' },
+              { icon: '◈', title: 'Longer Stays', desc: 'Content that justifies extending the stay' },
+              { icon: '◈', title: 'They Return', desc: 'A destination that becomes a habit' },
             ].map(({ icon, title, desc }) => (
               <div key={title} style={{ textAlign: 'center' }}>
                 <span style={{ color: '#c9a84c', fontSize: '1.4rem', display: 'block', marginBottom: '0.5rem' }}>{icon}</span>
@@ -312,7 +312,7 @@ export default function HomePage() {
           </div>
           <div style={T.divider} />
           <p style={{ ...T.body, color: '#c9a84c', fontSize: 'clamp(1rem, 1.6vw, 1.2rem)', fontWeight: 400, letterSpacing: '0.05em' }}>
-            Spoj prirode i sadržaja. Nije više mjesto dolaska — postaje mjesto ostanka.
+            Nature meets experience. No longer just a place to visit — it becomes a place to stay.
           </p>
         </GlassBox>
       </StaticSlide>
@@ -323,20 +323,20 @@ export default function HomePage() {
       ══════════════════════════════════════════════════════════════════════ */}
       <StaticSlide id="static-partnership" zIndex={16} height="200vh">
         <GlassBox className="mobile-scroll" style={{ maxWidth: '860px', padding: '3rem 3.5rem' }}>
-          <p style={T.label}>Model javno-privatnog partnerstva</p>
+          <p style={T.label}>Public-Private Partnership Model</p>
           <h2 style={{ ...T.h2, marginBottom: '2.2rem' }}>
-            Zajedno gradimo<br />
-            <span style={T.gold}>regionalnu destinaciju</span>
+            Together we build<br />
+            <span style={T.gold}>a regional destination</span>
           </h2>
 
           {/* PPP structure */}
           <div style={{ background: 'rgba(201,168,76,0.05)', borderRadius: '12px', padding: '1.4rem 1.6rem', marginBottom: '1.8rem' }}>
-            <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '1rem' }}>Podjela uloga</p>
+            <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '1rem' }}>Role Allocation</p>
             <div className="mobile-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '1.2rem' }}>
               {[
-                { role: 'Grad Varaždin', items: ['Osigurava prostor', 'Regulatorni okvir i nadzor', 'Bez financijskog izlaganja'] },
-                { role: 'M.A.K Grupa', items: ['Razvoj i financiranje', 'Operativno upravljanje', 'Preuzima sav operativni rizik'] },
-                { role: 'Investitori', items: ['Privatni kapital', 'Fazno ulaganje', 'Kontroliran rizik'] },
+                { role: 'City of Varaždin', items: ['Provides the space', 'Regulatory framework and oversight', 'No financial exposure'] },
+                { role: 'M.A.K Group', items: ['Development and financing', 'Operational management', 'Takes on all operational risk'] },
+                { role: 'Investors', items: ['Private capital', 'Phased investment', 'Controlled risk'] },
               ].map(({ role, items }) => (
                 <div key={role}>
                   <p style={{ ...T.body, color: 'rgba(255,255,255,0.4)', fontSize: 'clamp(0.6rem, 0.85vw, 0.72rem)', letterSpacing: '0.2em', textTransform: 'uppercase', marginBottom: '0.5rem' }}>{role}</p>
@@ -349,12 +349,12 @@ export default function HomePage() {
           </div>
 
           {/* City benefits */}
-          <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '1rem' }}>Koristi za Grad Varaždin</p>
+          <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '1rem' }}>Benefits for the City of Varaždin</p>
           <div className="mobile-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '1rem', marginBottom: '1.8rem' }}>
             {[
-              { title: 'Gospodarski učinak', items: ['Rast lokalne potrošnje', 'Poticanje poduzetništva', 'Nova radna mjesta'] },
-              { title: 'Turistički učinak', items: ['Jačanje pozicije Varaždina', 'Privlačenje regionalnih posjetitelja', 'Dulji boravak gostiju'] },
-              { title: 'Društveni učinak', items: ['Novi sadržaji za građane', 'Cjelogodišnja aktivnost', 'Očuvanje prirodnog karaktera'] },
+              { title: 'Economic Impact', items: ['Growth in local spending', 'Stimulation of entrepreneurship', 'New jobs created'] },
+              { title: 'Tourism Impact', items: ["Strengthening Varaždin's position", 'Attracting regional visitors', 'Longer guest stays'] },
+              { title: 'Social Impact', items: ['New amenities for residents', 'Year-round activity', 'Preservation of the natural character'] },
             ].map(({ title, items }) => (
               <div key={title} style={{ borderLeft: '2px solid rgba(201,168,76,0.3)', paddingLeft: '1rem' }}>
                 <p style={T.h3}>{title}</p>
@@ -370,14 +370,14 @@ export default function HomePage() {
           {/* Regional + community */}
           <div className="mobile-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.4rem' }}>
             <div>
-              <p style={{ ...T.h3, marginBottom: '0.7rem' }}>Varaždin kao regionalna destinacija</p>
-              <p style={{ ...T.body, marginBottom: '0.8rem' }}>Primarno tržište: Zagreb · Sjever Hrvatske · Slovenija · Austrija</p>
-              <p style={T.body}>Lokacija već ima promet i vidljivost. Projekt pretvara prolazak u dolazak.</p>
+              <p style={{ ...T.h3, marginBottom: '0.7rem' }}>Varaždin as a Regional Destination</p>
+              <p style={{ ...T.body, marginBottom: '0.8rem' }}>Primary market: Zagreb · Northern Croatia · Slovenia · Austria</p>
+              <p style={T.body}>The location already has traffic and visibility. The project turns transit into arrival.</p>
             </div>
             <div>
-              <p style={{ ...T.h3, marginBottom: '0.7rem' }}>Prostor ostaje za zajednicu</p>
+              <p style={{ ...T.h3, marginBottom: '0.7rem' }}>The Space Remains for the Community</p>
               <ul style={{ padding: 0, margin: 0 }}>
-                {['Kupanje i pristup vodi ostaju slobodni', 'Boravak na otvorenom — bez kompromisa', 'Prirodni ambijent se čuva', 'Dodaju se novi razlozi za dolazak'].map(i => <Bullet key={i}>{i}</Bullet>)}
+                {['Swimming and water access remain free', 'Outdoor leisure — without compromise', 'The natural setting is preserved', 'New reasons to visit are added'].map(i => <Bullet key={i}>{i}</Bullet>)}
               </ul>
             </div>
           </div>
@@ -390,19 +390,19 @@ export default function HomePage() {
       ══════════════════════════════════════════════════════════════════════ */}
       <StaticSlide id="static-nextstep" zIndex={17} height="150vh">
         <GlassBox style={{ maxWidth: '680px', textAlign: 'center', padding: '3rem 3.5rem' }}>
-          <p style={T.label}>Sljedeći korak</p>
+          <p style={T.label}>Next Step</p>
           <h2 style={{ ...T.h2, fontSize: 'clamp(2.2rem, 4vw, 3.4rem)', marginBottom: '1.6rem' }}>
-            Pokretanje<br />
-            <span style={T.gold}>Faze 1</span>
+            Launching<br />
+            <span style={T.gold}>Phase 1</span>
           </h2>
           <p style={{ ...T.body, marginBottom: '2rem', fontSize: 'clamp(0.9rem, 1.4vw, 1.05rem)', color: 'rgba(255,255,255,0.8)' }}>
-            Projekt je spreman za prelazak iz koncepta u provedbu.
-            Sljedeći korak je pokretanje prve, ograničene faze.
+            The project is ready to move from concept to implementation.
+            The next step is launching the first, limited phase.
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '2rem', textAlign: 'left' }}>
             {[
-              { title: 'Uključuje', items: ['Razradu Faze 1 tehnički i operativno', 'Definiranje modela provedbe', 'Usklađivanje s Gradom i dionicima'] },
-              { title: 'Faza 1 je', items: ['Ograničena i kontrolirana', 'Reverzibilna — bez dugoročnih obveza', 'Temelj za donošenje odluka na osnovu rezultata'] },
+              { title: 'This includes', items: ['Technical and operational development of Phase 1', 'Defining the implementation model', 'Alignment with the City and stakeholders'] },
+              { title: 'Phase 1 is', items: ['Limited and controlled', 'Reversible — with no long-term obligations', 'A foundation for decisions based on results'] },
             ].map(({ title, items }) => (
               <div key={title} style={{ background: 'rgba(201,168,76,0.06)', borderRadius: '10px', padding: '1.2rem' }}>
                 <p style={{ ...T.h3, color: '#c9a84c', marginBottom: '0.6rem', fontSize: 'clamp(0.75rem, 1.1vw, 0.9rem)' }}>{title}</p>
@@ -414,7 +414,7 @@ export default function HomePage() {
           </div>
           <div style={T.divider} />
           <p style={{ ...T.body, color: '#c9a84c', fontSize: 'clamp(0.95rem, 1.4vw, 1.05rem)', fontWeight: 400 }}>
-            Ne donosi se odluka o cijelom projektu.<br />Donosi se odluka o prvom koraku.
+            This is not a decision about the whole project.<br />It is a decision about the first step.
           </p>
         </GlassBox>
       </StaticSlide>
@@ -441,13 +441,13 @@ export default function HomePage() {
 
           {/* Conclusion card */}
           <GlassBox style={{ width: '100%', textAlign: 'center', padding: '2.4rem 3rem' }}>
-            <p style={T.label}>Zaključak</p>
+            <p style={T.label}>Conclusion</p>
             <h2 style={{ ...T.h2, fontSize: 'clamp(1.8rem, 3.2vw, 2.8rem)', marginBottom: '1.4rem' }}>
-              AquaCity ima potencijal postati<br />
-              <span style={T.gold}>ključna točka razvoja Varaždina</span>
+              AquaCity has the potential to become<br />
+              <span style={T.gold}>the key development point for Varaždin</span>
             </h2>
             <div style={{ display: 'flex', justifyContent: 'center', gap: '2.5rem', marginBottom: '1.8rem' }}>
-              {['Fazan', 'Kontroliran', 'Financijski održiv'].map(t => (
+              {['Phased', 'Controlled', 'Financially Sustainable'].map(t => (
                 <div key={t} style={{ textAlign: 'center' }}>
                   <span style={{ color: '#c9a84c', fontSize: '1rem', display: 'block', marginBottom: '0.3rem' }}>◈</span>
                   <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: 'clamp(0.75rem, 1.1vw, 0.9rem)', fontFamily: 'system-ui, sans-serif', fontWeight: 300, margin: 0 }}>{t}</p>
@@ -456,14 +456,14 @@ export default function HomePage() {
             </div>
             <div style={{ borderTop: '1px solid rgba(201,168,76,0.3)', paddingTop: '1.6rem' }}>
               <p style={{ color: '#ffffff', fontSize: 'clamp(1rem, 1.6vw, 1.2rem)', fontFamily: 'system-ui, sans-serif', fontWeight: 400, margin: '0 0 0.25rem 0' }}>Mario Kukec</p>
-              <p style={{ ...T.body, letterSpacing: '0.2em', textTransform: 'uppercase', fontSize: 'clamp(0.6rem, 0.9vw, 0.75rem)', marginBottom: '1.1rem' }}>Direktor · M.A.K Grupa d.o.o.</p>
+              <p style={{ ...T.body, letterSpacing: '0.2em', textTransform: 'uppercase', fontSize: 'clamp(0.6rem, 0.9vw, 0.75rem)', marginBottom: '1.1rem' }}>Director · M.A.K Group d.o.o.</p>
               <p style={{ ...T.body, lineHeight: 2.2, color: 'rgba(255,255,255,0.65)' }}>
                 <span style={T.gold}>mario@makgrupa.com</span><br />
                 +971 55 129 1080 · www.makgrupa.com
               </p>
             </div>
             <p style={{ ...T.body, fontSize: 'clamp(0.55rem, 0.8vw, 0.68rem)', color: 'rgba(255,255,255,0.2)', letterSpacing: '0.1em', marginTop: '1.4rem' }}>
-              Koncept, dizajn i prava razvoja u vlasništvu M.A.K Grupe | 2026
+              Concept, design and development rights owned by M.A.K Group | 2026
             </p>
           </GlassBox>
 

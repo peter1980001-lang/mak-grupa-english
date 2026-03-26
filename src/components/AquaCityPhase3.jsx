@@ -41,7 +41,7 @@ export default function AquaCityPhase3() {
             fontFamily: 'system-ui, sans-serif', fontWeight: 400,
             letterSpacing: '0.3em', textTransform: 'uppercase',
             borderLeft: '2px solid #c9a84c', paddingLeft: '0.75rem',
-          }}>Faza 3 · 2029</span>
+          }}>Phase 3 · 2029</span>
         </div>
 
         <div ref={cardRef} className="slide-card" style={{ position: 'absolute', top: '50%', left: '8%', transform: 'translateY(-50%)', maxWidth: '500px', opacity: 0 }}>
@@ -50,16 +50,16 @@ export default function AquaCityPhase3() {
               color: '#c9a84c', fontSize: 'clamp(0.65rem, 1vw, 0.8rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 400,
               letterSpacing: '0.3em', textTransform: 'uppercase', marginBottom: '1.2rem',
-            }}>Vodeni park</p>
+            }}>Water Park</p>
             <h2 style={{
               color: '#ffffff', fontSize: 'clamp(2rem, 3.8vw, 3.2rem)',
               fontFamily: 'system-ui, sans-serif', fontWeight: 300,
               lineHeight: 1.2, letterSpacing: '-0.02em', margin: '0 0 1.5rem 0',
             }}>
-              Aquapark na jezeru —<br /><span style={{ fontWeight: 600 }}>za sve uzraste</span>
+              Aquapark on the lake —<br /><span style={{ fontWeight: 600 }}>for all ages</span>
             </h2>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-              {['30+ vodenih atrakcija', 'Napuhavajuće platforme i tobogani', 'Najposjećeniji park u regiji'].map((item) => (
+              {['30+ water attractions', 'Inflatable platforms and slides', 'Most visited park in the region'].map((item) => (
                 <li key={item} style={{
                   color: 'rgba(255,255,255,0.7)', fontSize: 'clamp(0.9rem, 1.4vw, 1.05rem)',
                   fontFamily: 'system-ui, sans-serif', fontWeight: 300, marginBottom: '0.65rem',
